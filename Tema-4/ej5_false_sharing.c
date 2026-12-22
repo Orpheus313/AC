@@ -16,7 +16,7 @@
 #define NUM_THREADS 2
 #define LINEA 64
 #define N 100000000LL          // iteraciones por hilo
-#define REPS 21
+#define REPS 22
 
 #ifdef ATOMICO
 #define SUMA(p, i) __atomic_fetch_add((p), (i), __ATOMIC_RELAXED)
